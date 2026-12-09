@@ -1,0 +1,45 @@
+# Zest & Form
+
+A free, static website for Parvin's food and collaboration portfolio. It has no build step, paid hosting, or required services. Open `index.html` in a browser to preview it; the About page is `about.html`.
+
+## Personalize the site
+
+Edit `site-data.js`. Keep the quotation marks, commas, and square brackets in place. The file has examples, and empty lists deliberately show a "coming soon" message. Refresh the browser after saving changes. Only publish photos, logos, and other content you have permission to use.
+
+1. Make a folder named `images` next to `index.html`. Add your files there. Use lowercase file names without spaces. GitHub Pages file names are case-sensitive.
+2. Set `images.hero` and `images.portrait` to paths such as `"images/food.jpg"` and `"images/parvin.jpg"`. Until then, the site shows designed placeholders.
+   - Hero food photo: landscape or square, at least 1200 × 1200 pixels recommended.
+   - About portrait: vertical 4:5, at least 1200 × 1500 pixels recommended.
+   - Recipe photos: roughly square or landscape, at least 900 pixels wide recommended.
+   - Brand logos: transparent PNG or SVG, about 500 pixels wide recommended.
+   - JPEG, PNG, and WebP work for photos. Compress images for faster mobile loading; aim for under 500 KB each when practical. The layout crops photos to fit.
+3. Add a public email address to `email`, or leave it empty to direct inquiries to Instagram.
+4. Replace the starter About text by adding paragraphs to `about`, for example: `about: ["First paragraph.", "Second paragraph."],`
+5. Add as many collaborations, statistics, and recipes as you need. For example:
+
+```js
+brands: [
+  { name: "Brand name", logo: "images/brand.png", url: "https://www.instagram.com/p/POST_ID/" },
+  { name: "Another brand", logo: "", url: "https://www.instagram.com/reel/REEL_ID/" }
+],
+statistics: [
+  { value: "10K", label: "Instagram followers", asOf: "January 2027" },
+  { value: "15", label: "Brand collaborations", asOf: "January 2027" }
+],
+recipes: [
+  { title: "Recipe name", category: "BREAKFAST", image: "images/recipe.jpg", url: "https://www.instagram.com/reel/REEL_ID/" }
+]
+```
+
+Replace these examples with real information; the numbers and names above are not claims about the account. Each brand needs a name and a link to its actual collaboration post or reel. Logos and recipe images are optional. Each recipe needs a title and a link to its post, reel, or recipe page. Statistics are manually maintained, not automatically pulled from Instagram; include the date and update them when needed. The brand roller pauses on hover or keyboard focus and has a pause button. It starts paused for visitors who prefer reduced motion.
+
+## Publish for free with GitHub Pages
+
+To get **https://zestandform.github.io/**, the GitHub account or organization must be named `ZestAndForm` (GitHub usernames are case-insensitive), and its repository must be named `ZestAndForm.github.io`. This folder currently points to a different GitHub repository; publishing that repository as a project site would instead give it a URL under that repository owner's account.
+
+1. Create or sign in to the `ZestAndForm` GitHub account and create a **public** repository named `ZestAndForm.github.io`. If the username is unavailable, choose another available account name; the free URL must match it.
+2. Upload all the site files and your `images` folder to the root of that repository, or push this folder to it using Git. Do not upload secrets or private information.
+3. In the repository, open **Settings → Pages**. Under **Build and deployment**, choose **Deploy from a branch**, select `main` and `/ (root)`, and save.
+4. Wait for the deployment to finish, then visit `https://zestandform.github.io/`. Check **Actions** and **Settings → Pages** if it does not appear yet.
+
+Updates pushed to the publishing branch are redeployed. GitHub Pages offers the `github.io` address at no cost; a custom domain is optional and typically requires separate purchase. This project has not been published automatically.
